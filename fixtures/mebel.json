@@ -1,0 +1,1308 @@
+{
+ "business": {
+  "name": "Usta Mebel",
+  "kind": "Buyurtma asosida mebel ishlab chiqarish",
+  "summary": "Toshkentdagi mebel sexi: oshxona garnituri, shkaf va yotoqxona to'plamlarini buyurtma asosida tayyorlaydi. 12 ta usta ishlaydi, buyurtmalar Instagram va Telegram orqali keladi.",
+  "pains": [
+   "Buyurtmalar kechikadi",
+   "Buyurtma qaysi bosqichda ekani ko'rinmaydi",
+   "Material tugashi oldindan bilinmaydi"
+  ],
+  "accent": "teal"
+ },
+ "entities": [
+  {
+   "id": "buyurtmalar",
+   "name": "Buyurtmalar",
+   "singular": "Buyurtma",
+   "icon": "cart",
+   "description": "Har bir buyurtma o'lchovdan yetkazib berishgacha shu yerda kuzatiladi.",
+   "titleField": "mahsulot",
+   "fields": [
+    {
+     "id": "mahsulot",
+     "label": "Mahsulot",
+     "type": "text",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "mijoz",
+     "label": "Mijoz",
+     "type": "ref",
+     "options": [],
+     "ref": "mijozlar",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "bosqich",
+     "label": "Bosqich",
+     "type": "status",
+     "options": [
+      "O'lchov",
+      "Dizayn",
+      "Kesish",
+      "Yig'ish",
+      "Bo'yash",
+      "Yetkazish"
+     ],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "narx",
+     "label": "Umumiy narx",
+     "type": "money",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "avans",
+     "label": "Oldindan to'lov",
+     "type": "money",
+     "options": [],
+     "ref": "",
+     "required": false,
+     "inList": false
+    },
+    {
+     "id": "usta",
+     "label": "Mas'ul usta",
+     "type": "ref",
+     "options": [],
+     "ref": "ustalar",
+     "required": false,
+     "inList": true
+    },
+    {
+     "id": "muddat",
+     "label": "Topshirish muddati",
+     "type": "date",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "manba",
+     "label": "Manba",
+     "type": "select",
+     "options": [
+      "Instagram",
+      "Telegram",
+      "Tavsiya",
+      "Ko'rgazma zali"
+     ],
+     "ref": "",
+     "required": false,
+     "inList": false
+    }
+   ]
+  },
+  {
+   "id": "mijozlar",
+   "name": "Mijozlar",
+   "singular": "Mijoz",
+   "icon": "users",
+   "description": "Mijozlar bazasi va ularning buyurtmalar tarixi.",
+   "titleField": "ism",
+   "fields": [
+    {
+     "id": "ism",
+     "label": "Ism",
+     "type": "text",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "telefon",
+     "label": "Telefon",
+     "type": "phone",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "manzil",
+     "label": "Manzil",
+     "type": "text",
+     "options": [],
+     "ref": "",
+     "required": false,
+     "inList": true
+    },
+    {
+     "id": "manba",
+     "label": "Qayerdan keldi",
+     "type": "select",
+     "options": [
+      "Instagram",
+      "Telegram",
+      "Tavsiya",
+      "Ko'rgazma zali"
+     ],
+     "ref": "",
+     "required": false,
+     "inList": true
+    }
+   ]
+  },
+  {
+   "id": "ustalar",
+   "name": "Ustalar",
+   "singular": "Usta",
+   "icon": "tools",
+   "description": "Ustalar, ularning mutaxassisligi va yuklamasi.",
+   "titleField": "ism",
+   "fields": [
+    {
+     "id": "ism",
+     "label": "Ism",
+     "type": "text",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "mutaxassislik",
+     "label": "Mutaxassislik",
+     "type": "select",
+     "options": [
+      "Kesuvchi",
+      "Yig'uvchi",
+      "Bo'yoqchi",
+      "O'lchovchi"
+     ],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "telefon",
+     "label": "Telefon",
+     "type": "phone",
+     "options": [],
+     "ref": "",
+     "required": false,
+     "inList": true
+    },
+    {
+     "id": "oylik",
+     "label": "Oylik",
+     "type": "money",
+     "options": [],
+     "ref": "",
+     "required": false,
+     "inList": true
+    }
+   ]
+  },
+  {
+   "id": "materiallar",
+   "name": "Materiallar",
+   "singular": "Material",
+   "icon": "box",
+   "description": "Ombordagi material qoldig'i va minimal zaxira.",
+   "titleField": "nomi",
+   "fields": [
+    {
+     "id": "nomi",
+     "label": "Nomi",
+     "type": "text",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "qoldiq",
+     "label": "Qoldiq",
+     "type": "number",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "minimal",
+     "label": "Minimal zaxira",
+     "type": "number",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "olchov",
+     "label": "O'lchov birligi",
+     "type": "select",
+     "options": [
+      "list",
+      "dona",
+      "metr",
+      "kg",
+      "litr"
+     ],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "narx",
+     "label": "Birlik narxi",
+     "type": "money",
+     "options": [],
+     "ref": "",
+     "required": false,
+     "inList": true
+    }
+   ]
+  },
+  {
+   "id": "tolovlar",
+   "name": "To'lovlar",
+   "singular": "To'lov",
+   "icon": "wallet",
+   "description": "Mijozlardan tushgan avans va qoldiq to'lovlar.",
+   "titleField": "buyurtma",
+   "fields": [
+    {
+     "id": "buyurtma",
+     "label": "Buyurtma",
+     "type": "ref",
+     "options": [],
+     "ref": "buyurtmalar",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "summa",
+     "label": "Summa",
+     "type": "money",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "turi",
+     "label": "Turi",
+     "type": "select",
+     "options": [
+      "Avans",
+      "Qoldiq"
+     ],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "usul",
+     "label": "To'lov usuli",
+     "type": "select",
+     "options": [
+      "Naqd",
+      "Karta",
+      "Click",
+      "Payme",
+      "O'tkazma"
+     ],
+     "ref": "",
+     "required": true,
+     "inList": true
+    },
+    {
+     "id": "sana",
+     "label": "Sana",
+     "type": "date",
+     "options": [],
+     "ref": "",
+     "required": true,
+     "inList": true
+    }
+   ]
+  }
+ ],
+ "workflows": [
+  {
+   "id": "ishlab_chiqarish",
+   "entity": "buyurtmalar",
+   "field": "bosqich",
+   "name": "Ishlab chiqarish jarayoni",
+   "steps": [
+    {
+     "id": "olchov",
+     "label": "O'lchov",
+     "tone": "slate",
+     "slaDays": 2
+    },
+    {
+     "id": "dizayn",
+     "label": "Dizayn",
+     "tone": "violet",
+     "slaDays": 3
+    },
+    {
+     "id": "kesish",
+     "label": "Kesish",
+     "tone": "blue",
+     "slaDays": 3
+    },
+    {
+     "id": "yigish",
+     "label": "Yig'ish",
+     "tone": "amber",
+     "slaDays": 5
+    },
+    {
+     "id": "boyash",
+     "label": "Bo'yash",
+     "tone": "orange",
+     "slaDays": 3
+    },
+    {
+     "id": "yetkazish",
+     "label": "Yetkazish",
+     "tone": "green",
+     "slaDays": 1
+    }
+   ]
+  }
+ ],
+ "roles": [
+  {
+   "id": "egasi",
+   "name": "Egasi",
+   "people": 1,
+   "duties": [
+    "Kunlik hisobotni ko'rish",
+    "Narx va chegirmani tasdiqlash",
+    "Kechikishlarni nazorat qilish"
+   ],
+   "entities": [
+    "buyurtmalar",
+    "tolovlar",
+    "ustalar"
+   ]
+  },
+  {
+   "id": "menejer",
+   "name": "Menejer",
+   "people": 2,
+   "duties": [
+    "Buyurtma qabul qilish va avans olish",
+    "Mijoz bilan aloqa",
+    "Ustalarga ish taqsimlash"
+   ],
+   "entities": [
+    "buyurtmalar",
+    "mijozlar",
+    "tolovlar"
+   ]
+  },
+  {
+   "id": "usta",
+   "name": "Usta",
+   "people": 12,
+   "duties": [
+    "Bosqichni tugatgach botga yozish",
+    "Material sarfini kiritish"
+   ],
+   "entities": [
+    "buyurtmalar",
+    "materiallar"
+   ]
+  },
+  {
+   "id": "omborchi",
+   "name": "Omborchi",
+   "people": 1,
+   "duties": [
+    "Material kirim-chiqimi",
+    "Minimal zaxirani kuzatish"
+   ],
+   "entities": [
+    "materiallar"
+   ]
+  }
+ ],
+ "automations": [
+  {
+   "id": "kechikish",
+   "kind": "alert",
+   "entity": "buyurtmalar",
+   "when": "Buyurtma bosqichda me'yoridan ortiq tursa",
+   "then": "Menejer va mas'ul ustaga Telegramda ogohlantirish",
+   "channel": "telegram"
+  },
+  {
+   "id": "mijoz_xabar",
+   "kind": "reminder",
+   "entity": "buyurtmalar",
+   "when": "Buyurtma keyingi bosqichga o'tsa",
+   "then": "Mijozga holat haqida qisqa xabar",
+   "channel": "sms"
+  },
+  {
+   "id": "material",
+   "kind": "task",
+   "entity": "materiallar",
+   "when": "Qoldiq minimal zaxiradan kamaysa",
+   "then": "Omborchiga ta'minotchiga buyurtma qoralamasi tayyorlanadi",
+   "channel": "telegram"
+  },
+  {
+   "id": "qoldiq_tolov",
+   "kind": "reminder",
+   "entity": "tolovlar",
+   "when": "Buyurtma Yetkazish bosqichiga yetsa va qoldiq to'lanmagan bo'lsa",
+   "then": "Menejerga qoldiq to'lovni olish eslatmasi",
+   "channel": "telegram"
+  },
+  {
+   "id": "kunlik",
+   "kind": "report",
+   "entity": "buyurtmalar",
+   "when": "Har kuni 21:00 da",
+   "then": "Egasiga kunlik hisobot: yangi buyurtmalar, tushum, kechikishlar",
+   "channel": "telegram"
+  }
+ ],
+ "kpis": [
+  {
+   "id": "faol",
+   "label": "Faol buyurtmalar",
+   "entity": "buyurtmalar",
+   "op": "count",
+   "field": "",
+   "filterField": "",
+   "filterValue": "",
+   "format": "number",
+   "goodWhen": "up"
+  },
+  {
+   "id": "portfel",
+   "label": "Buyurtmalar portfeli",
+   "entity": "buyurtmalar",
+   "op": "sum",
+   "field": "narx",
+   "filterField": "",
+   "filterValue": "",
+   "format": "money",
+   "goodWhen": "up"
+  },
+  {
+   "id": "tushum",
+   "label": "Tushgan to'lovlar",
+   "entity": "tolovlar",
+   "op": "sum",
+   "field": "summa",
+   "filterField": "",
+   "filterValue": "",
+   "format": "money",
+   "goodWhen": "up"
+  },
+  {
+   "id": "yigishda",
+   "label": "Yig'ish bosqichida",
+   "entity": "buyurtmalar",
+   "op": "count",
+   "field": "",
+   "filterField": "bosqich",
+   "filterValue": "Yig'ish",
+   "format": "number",
+   "goodWhen": "down"
+  }
+ ],
+ "compliance": [
+  {
+   "id": "kassa",
+   "title": "Onlayn kassa yoki virtual kassa orqali chek berish",
+   "why": "Naqd va karta to'lovlarida chek berilmasa jarima qo'llaniladi.",
+   "severity": "high"
+  },
+  {
+   "id": "qr",
+   "title": "QR-kod orqali to'lov qabul qilish",
+   "why": "2026-yildan YaTT uchun 1-yanvardan, yuridik shaxslar uchun 1-iyuldan majburiy.",
+   "severity": "high"
+  },
+  {
+   "id": "esf",
+   "title": "Yuridik shaxslarga elektron hisob-faktura (ESF)",
+   "why": "Korxonalarga sotuvda Didox yoki Soliqservis orqali ESF rasmiylashtiriladi.",
+   "severity": "medium"
+  },
+  {
+   "id": "mehnat",
+   "title": "Ustalar bilan mehnat shartnomasi",
+   "why": "Xodimlar my.mehnat.uz orqali rasmiy ro'yxatdan o'tkazilishi kerak.",
+   "severity": "medium"
+  }
+ ],
+ "bot": {
+  "username": "usta_mebel_bot",
+  "commands": [
+   {
+    "example": "Ofis stollari kesildi, yig'ishga o'tdi",
+    "effect": "Buyurtma Yig'ish bosqichiga o'tadi, mijozga xabar ketadi",
+    "role": "Usta"
+   },
+   {
+    "example": "Dilfuza opadan qoldiq 9 mln 250 ming Click orqali tushdi",
+    "effect": "Qoldiq to'lov kiritiladi",
+    "role": "Menejer"
+   },
+   {
+    "example": "Yangi buyurtma: shkaf-kupe, Kamola, 8 mln 400 ming, avans 4 mln",
+    "effect": "Yangi buyurtma ochiladi",
+    "role": "Menejer"
+   },
+   {
+    "example": "LDSP oq rangdan 6 list qoldi",
+    "effect": "Material qoldig'i yangilanadi, kerak bo'lsa buyurtma tayyorlanadi",
+    "role": "Omborchi"
+   },
+   {
+    "example": "Qaysi buyurtmalar kechikyapti?",
+    "effect": "Kechikayotgan buyurtmalar ro'yxati",
+    "role": "Egasi"
+   }
+  ]
+ },
+ "team": [
+  {
+   "id": "muddat_nazoratchisi",
+   "name": "Bekzod",
+   "title": "Muddat nazoratchisi",
+   "mission": "Buyurtma va'da qilingan kunda topshirilishini ta'minlaydi: kechikayotganini oldindan ushlaydi va mijozni ogohlantiradi.",
+   "watches": [
+    "buyurtmalar",
+    "ustalar"
+   ],
+   "duties": [
+    "Har tong bosqichda me'yordan ortiq turgan buyurtmalarni topadi",
+    "Kechikadigan buyurtma mijoziga uzr va yangi sana bilan xabar tayyorlaydi",
+    "Mas'ul ustaga aniq topshiriq beradi"
+   ],
+   "schedule": "Har kuni 08:30",
+   "tone": "blue"
+  },
+  {
+   "id": "tolov_nazoratchisi",
+   "name": "Nodira",
+   "title": "To'lov va qoldiq nazoratchisi",
+   "mission": "Avans va qoldiq to'lovlarni kuzatadi, mijozlardagi pulni o'z vaqtida yig'adi.",
+   "watches": [
+    "buyurtmalar",
+    "tolovlar",
+    "mijozlar"
+   ],
+   "duties": [
+    "Yetkazishga yaqin, qoldig'i to'lanmagan buyurtmalarni topadi",
+    "Mijozga summa va Click/Payme havolasi bilan eslatma tayyorlaydi",
+    "Kunlik tushumni buyurtmalar bilan solishtiradi"
+   ],
+   "schedule": "Har kuni 09:00",
+   "tone": "green"
+  },
+  {
+   "id": "omborchi",
+   "name": "Sardor",
+   "title": "Material va xarid bo'yicha xodim",
+   "mission": "Ishlab chiqarish material yetishmasligidan to'xtab qolmasligini ta'minlaydi.",
+   "watches": [
+    "materiallar",
+    "buyurtmalar"
+   ],
+   "duties": [
+    "Minimal zaxiradan kam materiallarni topadi",
+    "Keyingi buyurtmalarga kerak bo'ladigan xarid ro'yxatini tuzadi",
+    "Yetkazib beruvchiga buyurtma xabarini tayyorlaydi"
+   ],
+   "schedule": "Har kuni 10:00",
+   "tone": "amber"
+  }
+ ],
+ "sample": [
+  {
+   "entity": "mijozlar",
+   "rows": [
+    {
+     "cells": [
+      {
+       "f": "ism",
+       "v": "Dilfuza Karimova"
+      },
+      {
+       "f": "telefon",
+       "v": "+998 90 314 22 18"
+      },
+      {
+       "f": "manzil",
+       "v": "Yunusobod, 4-kvartal"
+      },
+      {
+       "f": "manba",
+       "v": "Instagram"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "ism",
+       "v": "Bekzod Rahimov"
+      },
+      {
+       "f": "telefon",
+       "v": "+998 93 512 40 07"
+      },
+      {
+       "f": "manzil",
+       "v": "Chilonzor, 19-kvartal"
+      },
+      {
+       "f": "manba",
+       "v": "Telegram"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "ism",
+       "v": "Nodira Usmonova"
+      },
+      {
+       "f": "telefon",
+       "v": "+998 97 701 15 63"
+      },
+      {
+       "f": "manzil",
+       "v": "Mirzo Ulug'bek, Qorasuv"
+      },
+      {
+       "f": "manba",
+       "v": "Tavsiya"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "ism",
+       "v": "\"Nur Invest\" MChJ"
+      },
+      {
+       "f": "telefon",
+       "v": "+998 71 200 44 10"
+      },
+      {
+       "f": "manzil",
+       "v": "Shayxontohur, Navoiy ko'chasi"
+      },
+      {
+       "f": "manba",
+       "v": "Ko'rgazma zali"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "ism",
+       "v": "Sardor Aliyev"
+      },
+      {
+       "f": "telefon",
+       "v": "+998 99 845 30 21"
+      },
+      {
+       "f": "manzil",
+       "v": "Sergeli, 7-mavze"
+      },
+      {
+       "f": "manba",
+       "v": "Instagram"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "ism",
+       "v": "Aziza Tursunova"
+      },
+      {
+       "f": "telefon",
+       "v": "+998 94 667 12 90"
+      },
+      {
+       "f": "manzil",
+       "v": "Yakkasaroy"
+      },
+      {
+       "f": "manba",
+       "v": "Telegram"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity": "ustalar",
+   "rows": [
+    {
+     "cells": [
+      {
+       "f": "ism",
+       "v": "Rustam aka"
+      },
+      {
+       "f": "mutaxassislik",
+       "v": "Kesuvchi"
+      },
+      {
+       "f": "telefon",
+       "v": "+998 90 111 23 45"
+      },
+      {
+       "f": "oylik",
+       "v": "7500000"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "ism",
+       "v": "Javlon"
+      },
+      {
+       "f": "mutaxassislik",
+       "v": "Yig'uvchi"
+      },
+      {
+       "f": "telefon",
+       "v": "+998 91 222 34 56"
+      },
+      {
+       "f": "oylik",
+       "v": "6800000"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "ism",
+       "v": "Shuhrat"
+      },
+      {
+       "f": "mutaxassislik",
+       "v": "Bo'yoqchi"
+      },
+      {
+       "f": "telefon",
+       "v": "+998 93 333 45 67"
+      },
+      {
+       "f": "oylik",
+       "v": "6200000"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "ism",
+       "v": "Laziz"
+      },
+      {
+       "f": "mutaxassislik",
+       "v": "O'lchovchi"
+      },
+      {
+       "f": "telefon",
+       "v": "+998 94 444 56 78"
+      },
+      {
+       "f": "oylik",
+       "v": "5900000"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity": "buyurtmalar",
+   "rows": [
+    {
+     "cells": [
+      {
+       "f": "mahsulot",
+       "v": "Oshxona garnituri"
+      },
+      {
+       "f": "mijoz",
+       "v": "Dilfuza Karimova"
+      },
+      {
+       "f": "bosqich",
+       "v": "O'lchov"
+      },
+      {
+       "f": "narx",
+       "v": "18500000"
+      },
+      {
+       "f": "avans",
+       "v": "9250000"
+      },
+      {
+       "f": "usta",
+       "v": "Laziz"
+      },
+      {
+       "f": "muddat",
+       "v": "2027-01-08"
+      },
+      {
+       "f": "manba",
+       "v": "Instagram"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "mahsulot",
+       "v": "Yotoqxona to'plami"
+      },
+      {
+       "f": "mijoz",
+       "v": "Nodira Usmonova"
+      },
+      {
+       "f": "bosqich",
+       "v": "Dizayn"
+      },
+      {
+       "f": "narx",
+       "v": "24000000"
+      },
+      {
+       "f": "avans",
+       "v": "12000000"
+      },
+      {
+       "f": "usta",
+       "v": "Laziz"
+      },
+      {
+       "f": "muddat",
+       "v": "2027-01-15"
+      },
+      {
+       "f": "manba",
+       "v": "Tavsiya"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "mahsulot",
+       "v": "Ofis stollari, 8 dona"
+      },
+      {
+       "f": "mijoz",
+       "v": "\"Nur Invest\" MChJ"
+      },
+      {
+       "f": "bosqich",
+       "v": "Kesish"
+      },
+      {
+       "f": "narx",
+       "v": "31200000"
+      },
+      {
+       "f": "avans",
+       "v": "15600000"
+      },
+      {
+       "f": "usta",
+       "v": "Rustam aka"
+      },
+      {
+       "f": "muddat",
+       "v": "2026-12-16"
+      },
+      {
+       "f": "manba",
+       "v": "Ko'rgazma zali"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "mahsulot",
+       "v": "Bolalar xonasi"
+      },
+      {
+       "f": "mijoz",
+       "v": "Sardor Aliyev"
+      },
+      {
+       "f": "bosqich",
+       "v": "Kesish"
+      },
+      {
+       "f": "narx",
+       "v": "11000000"
+      },
+      {
+       "f": "avans",
+       "v": "5500000"
+      },
+      {
+       "f": "usta",
+       "v": "Rustam aka"
+      },
+      {
+       "f": "muddat",
+       "v": "2026-12-28"
+      },
+      {
+       "f": "manba",
+       "v": "Instagram"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "mahsulot",
+       "v": "Mehmonxona devori"
+      },
+      {
+       "f": "mijoz",
+       "v": "Aziza Tursunova"
+      },
+      {
+       "f": "bosqich",
+       "v": "Yig'ish"
+      },
+      {
+       "f": "narx",
+       "v": "15000000"
+      },
+      {
+       "f": "avans",
+       "v": "7500000"
+      },
+      {
+       "f": "usta",
+       "v": "Javlon"
+      },
+      {
+       "f": "muddat",
+       "v": "2026-12-17"
+      },
+      {
+       "f": "manba",
+       "v": "Telegram"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "mahsulot",
+       "v": "Shkaf-kupe"
+      },
+      {
+       "f": "mijoz",
+       "v": "Bekzod Rahimov"
+      },
+      {
+       "f": "bosqich",
+       "v": "Bo'yash"
+      },
+      {
+       "f": "narx",
+       "v": "7200000"
+      },
+      {
+       "f": "avans",
+       "v": "3600000"
+      },
+      {
+       "f": "usta",
+       "v": "Shuhrat"
+      },
+      {
+       "f": "muddat",
+       "v": "2026-12-23"
+      },
+      {
+       "f": "manba",
+       "v": "Telegram"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "mahsulot",
+       "v": "Dahliz mebeli"
+      },
+      {
+       "f": "mijoz",
+       "v": "Dilfuza Karimova"
+      },
+      {
+       "f": "bosqich",
+       "v": "Yetkazish"
+      },
+      {
+       "f": "narx",
+       "v": "6800000"
+      },
+      {
+       "f": "avans",
+       "v": "3400000"
+      },
+      {
+       "f": "usta",
+       "v": "Javlon"
+      },
+      {
+       "f": "muddat",
+       "v": "2026-12-20"
+      },
+      {
+       "f": "manba",
+       "v": "Instagram"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity": "materiallar",
+   "rows": [
+    {
+     "cells": [
+      {
+       "f": "nomi",
+       "v": "LDSP oq, 16 mm"
+      },
+      {
+       "f": "qoldiq",
+       "v": "6"
+      },
+      {
+       "f": "minimal",
+       "v": "20"
+      },
+      {
+       "f": "olchov",
+       "v": "list"
+      },
+      {
+       "f": "narx",
+       "v": "385000"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "nomi",
+       "v": "MDF fasad, mat"
+      },
+      {
+       "f": "qoldiq",
+       "v": "34"
+      },
+      {
+       "f": "minimal",
+       "v": "15"
+      },
+      {
+       "f": "olchov",
+       "v": "list"
+      },
+      {
+       "f": "narx",
+       "v": "520000"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "nomi",
+       "v": "Blum petlya"
+      },
+      {
+       "f": "qoldiq",
+       "v": "140"
+      },
+      {
+       "f": "minimal",
+       "v": "100"
+      },
+      {
+       "f": "olchov",
+       "v": "dona"
+      },
+      {
+       "f": "narx",
+       "v": "42000"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "nomi",
+       "v": "Kromka PVX"
+      },
+      {
+       "f": "qoldiq",
+       "v": "260"
+      },
+      {
+       "f": "minimal",
+       "v": "300"
+      },
+      {
+       "f": "olchov",
+       "v": "metr"
+      },
+      {
+       "f": "narx",
+       "v": "3500"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "entity": "tolovlar",
+   "rows": [
+    {
+     "cells": [
+      {
+       "f": "buyurtma",
+       "v": "Oshxona garnituri"
+      },
+      {
+       "f": "summa",
+       "v": "9250000"
+      },
+      {
+       "f": "turi",
+       "v": "Avans"
+      },
+      {
+       "f": "usul",
+       "v": "Click"
+      },
+      {
+       "f": "sana",
+       "v": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "buyurtma",
+       "v": "Yotoqxona to'plami"
+      },
+      {
+       "f": "summa",
+       "v": "12000000"
+      },
+      {
+       "f": "turi",
+       "v": "Avans"
+      },
+      {
+       "f": "usul",
+       "v": "O'tkazma"
+      },
+      {
+       "f": "sana",
+       "v": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "buyurtma",
+       "v": "Ofis stollari, 8 dona"
+      },
+      {
+       "f": "summa",
+       "v": "15600000"
+      },
+      {
+       "f": "turi",
+       "v": "Avans"
+      },
+      {
+       "f": "usul",
+       "v": "O'tkazma"
+      },
+      {
+       "f": "sana",
+       "v": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "cells": [
+      {
+       "f": "buyurtma",
+       "v": "Shkaf-kupe"
+      },
+      {
+       "f": "summa",
+       "v": "3600000"
+      },
+      {
+       "f": "turi",
+       "v": "Avans"
+      },
+      {
+       "f": "usul",
+       "v": "Naqd"
+      },
+      {
+       "f": "sana",
+       "v": "2026-12-09"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
